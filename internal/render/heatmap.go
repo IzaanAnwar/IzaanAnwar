@@ -42,7 +42,7 @@ func heatmap(data summary, p palette) []byte {
 	s.text(51, 261, 12, 500, p.muted, "start", "Incomplete coverage")
 	s.text(701, 261, 12, 500, p.muted, "end", "Less")
 	for i, color := range p.levels {
-		s.cell(714+i*15, 251, color, false, []string{"0", "1–4", "5–9", "10–19", "20+"}[i])
+		s.cell(714+i*15, 251, color, false, []string{"0", "1–9", "10–24", "25–99", "100+"}[i])
 	}
 	s.text(798, 261, 12, 500, p.muted, "start", "More")
 	return s.finish()
@@ -50,11 +50,11 @@ func heatmap(data summary, p palette) []byte {
 
 func level(count int64) int {
 	switch {
-	case count >= 20:
+	case count >= 100:
 		return 4
-	case count >= 10:
+	case count >= 25:
 		return 3
-	case count >= 5:
+	case count >= 10:
 		return 2
 	case count >= 1:
 		return 1

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="248" viewBox="0 0 880 248" role="img" aria-labelledby="cover-title">
+  <title id="cover-title">Behind the click.</title>
+  <rect width="880" height="248" rx="12" fill="#ef7053"/>
+  <g fill="#24221e" font-family="Arial Black, Helvetica Neue, Arial, sans-serif" font-weight="900" font-size="98" letter-spacing="-6">
+    <text x="32" y="108">Behind</text>
+    <text x="32" y="204">the click.</text>
+  </g>
+  <g fill="none" stroke="#24221e" stroke-width="1.5">
+    <path d="M571 54h112l33 36h112M571 123h257M571 189h112l33-34h112" opacity=".72"/>
+    <path d="M617 32v182m73-182v182m73-182v182m65-182v182" opacity=".20" stroke-dasharray="3 6"/>
+  </g>
+  <g fill="#ef7053" stroke="#24221e" stroke-width="2">
+    <circle cx="571" cy="54" r="5"/>
+    <circle cx="571" cy="123" r="5"/>
+    <circle cx="571" cy="189" r="5"/>
+    <circle cx="716" cy="90" r="5"/>
+    <circle cx="716" cy="155" r="5"/>
+    <circle cx="828" cy="90" r="5"/>
+    <circle cx="828" cy="155" r="5"/>
+  </g>
+  <circle cx="828" cy="123" r="5" fill="#24221e"/>
+</svg>

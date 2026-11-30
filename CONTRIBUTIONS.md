@@ -58,6 +58,8 @@ On November 28, 2026, a read using the verified personal GitHub login returned t
 
 GitHub returned restricted contributions for the personal account, including 544 in the 2026 response. The daily counts already included them and summed to the public graph total. Both returned employer years had a restricted count of zero. This establishes what the personal credential could see at the time. Any employer activity GitHub does not expose in its aggregate calendar is outside the archive. If employer policy allows and you want that visibility changed, the setting belongs to the employer account owner. The tracker adds the calendar’s daily counts once and ignores the separate restricted total when storing and rendering.
 
+On November 30, 2026, after anonymized private contribution visibility was enabled on the employer account, the personal repository’s built-in Actions token backfilled 1,475 contributions for 2025 and 8,236 for 2026 at the time of the run. The signed-out graphs showed the same historical total for 2025 and 8,237 for the still-active 2026 calendar when checked after the run.
+
 References · [GitHub GraphQL user schema](https://docs.github.com/en/graphql/reference/users) · [GraphQL authentication](https://docs.github.com/en/graphql/guides/forming-calls-with-graphql) · [Profile contribution visibility](https://docs.github.com/en/account-and-profile/concepts/contributions-on-your-profile)
 
 ## Troubleshooting

@@ -16,12 +16,12 @@ type palette struct {
 }
 
 var light = palette{
-	"#ffffff", "#f6f8fa", "#1f2328", "#4b5563", "#d0d7de", "#116329", "#57606a",
-	[5]string{"#ebedf0", "#aceebb", "#4ac26b", "#2da44e", "#116329"},
+	"#fffaf5", "#f3e9df", "#24221e", "#665850", "#e2d4c8", "#963d2c", "#806c61",
+	[5]string{"#f0e7df", "#f7c4b2", "#ec896c", "#c95d44", "#8f3929"},
 }
 var dark = palette{
-	"#0d1117", "#151b23", "#f0f6fc", "#a6b0bd", "#30363d", "#7ee787", "#8b949e",
-	[5]string{"#21262d", "#0e4429", "#006d32", "#26a641", "#39d353"},
+	"#1c1b18", "#26231f", "#fff4e9", "#cbbcaf", "#433830", "#ff9174", "#a89383",
+	[5]string{"#302923", "#593025", "#9b4e38", "#d66e51", "#ff987b"},
 }
 
 const width = 880
