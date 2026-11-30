@@ -1,0 +1,73 @@
+name: Sync GitHub Contributions
+
+on:
+  schedule:
+    - cron: '23 0 * * *'
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: Contribution archive operation
+        type: choice
+        options: [sync, backfill, reconcile]
+        default: sync
+
+permissions:
+  contents: write
+
+concurrency:
+  group: contribution-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
+        with:
+          go-version: stable
+          cache-dependency-path: go.sum
+
+      - name: Test and build
+        run: |
+          go test ./...
+          go build -o "$RUNNER_TEMP/contribution-tracker" ./cmd/tracker
+
+      - name: Synchronize and render
+        id: sync
+        env:
+          ACTIONS_API_TOKEN: ${{ github.token }}
+          PERSONAL_API_TOKEN: ${{ secrets.CONTRIBUTIONS_TOKEN }}
+          PERSONAL_LOGIN: ${{ github.repository_owner }}
+          MODE: ${{ inputs.mode || 'sync' }}
+        run: |
+          case "$MODE" in
+            sync|backfill|reconcile) ;;
+            *) exit 2 ;;
+          esac
+          tracker="$RUNNER_TEMP/contribution-tracker"
+          # Remove both parent-shell token variables from the tracker process.
+          status=0
+          env -u ACTIONS_API_TOKEN -u PERSONAL_API_TOKEN GH_TOKEN="$ACTIONS_API_TOKEN" "$tracker" "$MODE" || status=$?
+          if [[ "$status" == 3 && -n "$PERSONAL_API_TOKEN" ]]; then
+            env -u ACTIONS_API_TOKEN -u PERSONAL_API_TOKEN GH_TOKEN="$PERSONAL_API_TOKEN" "$tracker" doctor --verify-viewer "$PERSONAL_LOGIN"
+            status=0
+            env -u ACTIONS_API_TOKEN -u PERSONAL_API_TOKEN GH_TOKEN="$PERSONAL_API_TOKEN" "$tracker" "$MODE" || status=$?
+          fi
+          if [[ "$status" == 0 || "$status" == 4 ]]; then
+            echo 'snapshot_ready=true' >> "$GITHUB_OUTPUT"
+          fi
+          exit "$status"
+
+      - name: Persist changed archives and profile assets
+        if: ${{ !cancelled() && steps.sync.outputs.snapshot_ready == 'true' }}
+        run: |
+          git config --local user.name 'github-actions[bot]'
+          git config --local user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- README.md assets/
+          if [[ -d data ]]; then git add -- data/; fi
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'chore: sync contribution archive'
+          git push origin "HEAD:$GITHUB_REF"

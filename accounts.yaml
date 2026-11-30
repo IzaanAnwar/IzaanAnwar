@@ -1,0 +1,14 @@
+accounts:
+  - username: IzaanAnwar
+    id: U_kgDOBee_qw
+    label: Personal
+    type: personal
+    status: active
+  - username: izaan-seaionl
+    id: U_kgDODDvbZg
+    label: Seaionl / CertPing
+    type: professional
+    status: active
+
+settings:
+  refresh_window_days: 30

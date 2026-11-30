@@ -1,0 +1,5 @@
+/tracker
+/.tracker-lock/
+/assets/.tracker-*
+/data/*/.tracker-*
+/.tracker-*
