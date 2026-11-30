@@ -13,7 +13,7 @@
 <text x="211" y="161" font-size="24" font-weight="700" fill="#1f2328" text-anchor="start">614</text>
 <rect x="362" y="100" width="155" height="83" rx="10" fill="#f6f8fa"/>
 <text x="376" y="128" font-size="12" font-weight="550" fill="#4b5563" text-anchor="start">Active days</text>
-<text x="376" y="161" font-size="24" font-weight="700" fill="#1f2328" text-anchor="start">522</text>
+<text x="376" y="161" font-size="24" font-weight="700" fill="#1f2328" text-anchor="start">526</text>
 <rect x="527" y="100" width="155" height="83" rx="10" fill="#f6f8fa"/>
 <text x="541" y="128" font-size="12" font-weight="550" fill="#4b5563" text-anchor="start">Current streak</text>
 <text x="541" y="161" font-size="24" font-weight="700" fill="#1f2328" text-anchor="start">1 day</text>
