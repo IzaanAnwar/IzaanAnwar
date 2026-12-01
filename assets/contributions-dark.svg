@@ -4,9 +4,8 @@
 <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">
 <text x="32" y="49" font-size="27" font-weight="650" fill="#fff4e9" text-anchor="start">Combined GitHub contributions</text>
 <text x="32" y="76" font-size="14" font-weight="400" fill="#cbbcaf" text-anchor="start">Last 365 days of the archive</text>
-<text x="848" y="75" font-size="13" font-weight="500" fill="#cbbcaf" text-anchor="end">Dec 1, 2025 – Nov 30, 2026</text>
+<text x="848" y="75" font-size="13" font-weight="500" fill="#cbbcaf" text-anchor="end">Dec 2, 2025 – Dec 1, 2026</text>
 <text x="78" y="106" font-size="11" font-weight="500" fill="#cbbcaf" text-anchor="start">Dec</text>
-<rect x="78" y="132" width="11" height="11" rx="2" fill="#9b4e38"><title>2025-12-01 · 20 recorded</title></rect>
 <rect x="78" y="147" width="11" height="11" rx="2" fill="#593025"><title>2025-12-02 · 9 recorded</title></rect>
 <rect x="78" y="162" width="11" height="11" rx="2" fill="#9b4e38"><title>2025-12-03 · 17 recorded</title></rect>
 <rect x="78" y="177" width="11" height="11" rx="2" fill="#9b4e38"><title>2025-12-04 · 19 recorded</title></rect>
@@ -381,7 +380,9 @@
 <rect x="792" y="192" width="11" height="11" rx="2" fill="#d66e51"><title>2026-11-27 · 93 recorded</title></rect>
 <rect x="792" y="207" width="11" height="11" rx="2" fill="#9b4e38"><title>2026-11-28 · 10 recorded</title></rect>
 <rect x="806" y="117" width="11" height="11" rx="2" fill="#302923"><title>2026-11-29 · 0 recorded</title></rect>
-<rect x="806" y="132" width="11" height="11" rx="2" fill="#593025"><title>2026-11-30 · 6 recorded</title></rect>
+<rect x="806" y="132" width="11" height="11" rx="2" fill="#ff987b"><title>2026-11-30 · 115 recorded</title></rect>
+<text x="806" y="106" font-size="11" font-weight="500" fill="#cbbcaf" text-anchor="start">Dec</text>
+<rect x="806" y="147" width="11" height="11" rx="2" fill="#d66e51"><title>2026-12-01 · 95 recorded</title></rect>
 <text x="32" y="141" font-size="11" font-weight="500" fill="#cbbcaf" text-anchor="start">Mon</text>
 <text x="32" y="171" font-size="11" font-weight="500" fill="#cbbcaf" text-anchor="start">Wed</text>
 <text x="32" y="201" font-size="11" font-weight="500" fill="#cbbcaf" text-anchor="start">Fri</text>
