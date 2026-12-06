@@ -4,16 +4,16 @@
 <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">
 <text x="32" y="49" font-size="27" font-weight="650" fill="#fff4e9" text-anchor="start">Engineering contributions</text>
 <text x="32" y="76" font-size="14" font-weight="400" fill="#cbbcaf" text-anchor="start">GitHub contribution archive</text>
-<text x="848" y="75" font-size="13" font-weight="500" fill="#cbbcaf" text-anchor="end">Recorded through Dec 5, 2026</text>
+<text x="848" y="75" font-size="13" font-weight="500" fill="#cbbcaf" text-anchor="end">Recorded through Dec 6, 2026</text>
 <rect x="32" y="100" width="155" height="83" rx="10" fill="#26231f"/>
 <text x="46" y="128" font-size="12" font-weight="550" fill="#cbbcaf" text-anchor="start">Lifetime recorded</text>
-<text x="46" y="161" font-size="24" font-weight="700" fill="#fff4e9" text-anchor="start">13,479</text>
+<text x="46" y="161" font-size="24" font-weight="700" fill="#fff4e9" text-anchor="start">13,530</text>
 <rect x="197" y="100" width="155" height="83" rx="10" fill="#26231f"/>
 <text x="211" y="128" font-size="12" font-weight="550" fill="#cbbcaf" text-anchor="start">2026 recorded</text>
-<text x="211" y="161" font-size="24" font-weight="700" fill="#fff4e9" text-anchor="start">9,061</text>
+<text x="211" y="161" font-size="24" font-weight="700" fill="#fff4e9" text-anchor="start">9,112</text>
 <rect x="362" y="100" width="155" height="83" rx="10" fill="#26231f"/>
 <text x="376" y="128" font-size="12" font-weight="550" fill="#cbbcaf" text-anchor="start">Active days</text>
-<text x="376" y="161" font-size="24" font-weight="700" fill="#fff4e9" text-anchor="start">816</text>
+<text x="376" y="161" font-size="24" font-weight="700" fill="#fff4e9" text-anchor="start">817</text>
 <rect x="527" y="100" width="155" height="83" rx="10" fill="#26231f"/>
 <text x="541" y="128" font-size="12" font-weight="550" fill="#cbbcaf" text-anchor="start">Current streak</text>
 <text x="541" y="161" font-size="24" font-weight="700" fill="#fff4e9" text-anchor="start">0 days</text>
@@ -28,18 +28,18 @@
 <text x="32" y="281" font-size="12" font-weight="500" fill="#ff9174" text-anchor="start">@IzaanAnwar</text>
 </a>
 <text x="594" y="262" font-size="13" font-weight="650" fill="#fff4e9" text-anchor="end">Active</text>
-<text x="594" y="281" font-size="12" font-weight="400" fill="#cbbcaf" text-anchor="end">Updated Dec 5, 2026</text>
-<text x="848" y="262" font-size="16" font-weight="700" fill="#fff4e9" text-anchor="end">3,605</text>
-<text x="848" y="281" font-size="12" font-weight="400" fill="#cbbcaf" text-anchor="end">26.7% of recorded</text>
+<text x="594" y="281" font-size="12" font-weight="400" fill="#cbbcaf" text-anchor="end">Updated Dec 6, 2026</text>
+<text x="848" y="262" font-size="16" font-weight="700" fill="#fff4e9" text-anchor="end">3,638</text>
+<text x="848" y="281" font-size="12" font-weight="400" fill="#cbbcaf" text-anchor="end">26.9% of recorded</text>
 <path d="M32 298H848" stroke="#433830"/>
 <a href="https://github.com/izaan-seaionl">
 <text x="32" y="320" font-size="14" font-weight="650" fill="#fff4e9" text-anchor="start">Seaionl / CertPing</text>
 <text x="32" y="339" font-size="12" font-weight="500" fill="#ff9174" text-anchor="start">@izaan-seaionl</text>
 </a>
 <text x="594" y="320" font-size="13" font-weight="650" fill="#fff4e9" text-anchor="end">Active</text>
-<text x="594" y="339" font-size="12" font-weight="400" fill="#cbbcaf" text-anchor="end">Updated Dec 5, 2026</text>
-<text x="848" y="320" font-size="16" font-weight="700" fill="#fff4e9" text-anchor="end">9,874</text>
-<text x="848" y="339" font-size="12" font-weight="400" fill="#cbbcaf" text-anchor="end">73.3% of recorded</text>
+<text x="594" y="339" font-size="12" font-weight="400" fill="#cbbcaf" text-anchor="end">Updated Dec 6, 2026</text>
+<text x="848" y="320" font-size="16" font-weight="700" fill="#fff4e9" text-anchor="end">9,892</text>
+<text x="848" y="339" font-size="12" font-weight="400" fill="#cbbcaf" text-anchor="end">73.1% of recorded</text>
 <path d="M32 356H848" stroke="#433830"/>
 <text x="32" y="388" font-size="17" font-weight="650" fill="#fff4e9" text-anchor="start">Annual activity</text>
 <text x="32" y="420" font-size="13" font-weight="550" fill="#fff4e9" text-anchor="start">2022</text>
@@ -56,12 +56,12 @@
 <text x="848" y="482" font-size="13" font-weight="650" fill="#fff4e9" text-anchor="end">1,355</text>
 <text x="32" y="513" font-size="13" font-weight="550" fill="#fff4e9" text-anchor="start">2025</text>
 <rect x="100" y="502" width="660" height="12" rx="6" fill="#26231f"/>
-<rect x="100" y="502" width="188" height="12" rx="6" fill="#ff9174"/>
+<rect x="100" y="502" width="187" height="12" rx="6" fill="#ff9174"/>
 <text x="848" y="513" font-size="13" font-weight="650" fill="#fff4e9" text-anchor="end">2,586</text>
 <text x="32" y="544" font-size="13" font-weight="550" fill="#fff4e9" text-anchor="start">2026</text>
 <rect x="100" y="533" width="660" height="12" rx="6" fill="#26231f"/>
 <rect x="100" y="533" width="660" height="12" rx="6" fill="#ff9174"/>
-<text x="848" y="544" font-size="13" font-weight="650" fill="#fff4e9" text-anchor="end">9,061</text>
+<text x="848" y="544" font-size="13" font-weight="650" fill="#fff4e9" text-anchor="end">9,112</text>
 <text x="32" y="594" font-size="12" font-weight="400" fill="#cbbcaf" text-anchor="start">Streaks use consecutive days with a recorded contribution. Counts reflect available coverage.</text>
 </g>
 </svg>
