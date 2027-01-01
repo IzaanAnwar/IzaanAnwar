@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "account_id": "U_kgDODDvbZg",
+  "username": "izaan-seaionl",
+  "year": 2027,
+  "account_created_date": "2025-03-27",
+  "last_successful_sync": "2027-01-01T07:21:11Z",
+  "source": "github_graphql",
+  "coverage": [
+    {
+      "from": "2027-01-01",
+      "through": "2027-01-01"
+    }
+  ],
+  "contributions": {
+    "2027-01-01": 0
+  }
+}
